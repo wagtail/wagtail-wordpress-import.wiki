@@ -2,14 +2,14 @@ Create a new release and upload to PyPi
 
 Clone [this repo](https://github.com/torchbox/wagtail-wordpress-import)
 `cd wagtail-wordpress-import` (stay on the `main` branch)
-
-Locally:
-
 - Bump the version in [<package_name>/init.py](https://github.com/torchbox/wagtail-wordpress-import/blob/main/wagtail_wordpress_import/__init__.py) and commit it. Then push to the main branch.
 
 GitHub Web:
 
 - [Create a github release](https://github.com/torchbox/wagtail-wordpress-import/releases/new) (on the right hand side when you view the repository on the web)
+
+Locally:
+
 - run `pip install --upgrade wheel setuptools twine`
 - run `python setup.py bdist_wheel`
 - run `python setup.py sdist`
