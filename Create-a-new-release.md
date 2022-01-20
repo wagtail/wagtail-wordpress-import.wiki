@@ -8,7 +8,7 @@ GitHub Web:
 
 - [Create a github release](https://github.com/torchbox/wagtail-wordpress-import/releases/new) (on the right hand side when you view the repository on the web)
 
-Locally:
+Locally: (to create the package files)
 
 - run `pip install --upgrade wheel setuptools twine`
 - run `python setup.py bdist_wheel`
