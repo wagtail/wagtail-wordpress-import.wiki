@@ -5,7 +5,7 @@ Clone [this repo](https://github.com/torchbox/wagtail-wordpress-import)
 
 Locally:
 
-- Bump the version in [<package_name>/init.py](https://github.com/torchbox/wagtail-wordpress-import/blob/main/wagtail_wordpress_import/__init__.py) and commit it the push to the main branch.
+- Bump the version in [<package_name>/init.py](https://github.com/torchbox/wagtail-wordpress-import/blob/main/wagtail_wordpress_import/__init__.py) and commit it. Then push to the main branch.
 
 GitHub Web:
 
