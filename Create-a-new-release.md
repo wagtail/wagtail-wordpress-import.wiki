@@ -1,6 +1,6 @@
 Create a new release and upload to PyPi
 
-- Bump the version in <package_name>/init.py and commit that
+- Bump the version in <package_name>/init.py and commit that <https://github.com/torchbox/wagtail-wordpress-import/blob/main/wagtail_wordpress_import/__init__.py>
 - Create a github release (on the right hand side when you view the repository on the web)
 - pip install --upgrade wheel setuptools twine ('whee'l is used to build wheelfiles. 'setuptools' is Python's builtin tools for handling setup.py files, which can be updated with pip. twine is used to upload to pypi)
 - python setup.py bdist_wheel
