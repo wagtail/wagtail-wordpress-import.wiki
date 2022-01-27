@@ -4,7 +4,7 @@
 
 Clone: <https://github.com/nickmoreton/wwi-docker-develop>
 
-This is a work in progress project at the moment. Please try it out and contribute to it and let us know of any issues you find.
+This is a work in progress project at the moment. Please try it out and contribute to it and let us know of any issues you find or enhancements you'd like to see.
 
 ## Local development
 
